@@ -1,0 +1,74 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Mondadori.BrandLife.PRJ.BMonitor.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="ID_IDB_WORKGROUP" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">99</Value>
+    </Setting>
+    <Setting Name="API_FILE" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">/damAPI/damfile/%TOKEN%/file-by-guid/{guid}</Value>
+    </Setting>
+    <Setting Name="API_THUMB" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">/damAPI/damimage/%TOKEN%/image-by-guid/{guid}/small</Value>
+    </Setting>
+    <Setting Name="API_MEDIUM" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">/damAPI/damimage/%TOKEN%/image-by-guid/{guid}/medium</Value>
+    </Setting>
+    <Setting Name="API_BIG" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">/damAPI/damimage/%TOKEN%/image-by-guid/{guid}/big</Value>
+    </Setting>
+    <Setting Name="IDB_VOLUME_BOOK_NAME" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BIM_Books</Value>
+    </Setting>
+    <Setting Name="IDB_VOLUME_TO_IGNORE" Type="System.Collections.Specialized.StringCollection" Scope="Application">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"&gt;
+  &lt;string&gt;x_Recycle&lt;/string&gt;
+  &lt;string&gt;xCOVERS&lt;/string&gt;
+  &lt;string&gt;xPROJECTS&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="DEBUG_USER_UID" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">setup</Value>
+    </Setting>
+    <Setting Name="IDB_SETTINGS_BASE_URL" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BaseUrl</Value>
+    </Setting>
+    <Setting Name="SAVE_PAYLOAD_AS_JSON" Type="System.Boolean" Scope="Application">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="PAYLOAD_JSON_PATH" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">E:\BMonitor_Export</Value>
+    </Setting>
+    <Setting Name="MAIL_TEMPLATE_NAME_OK" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">018_MBM_bMonitorExport</Value>
+    </Setting>
+    <Setting Name="DATASET_HASH_GROUP_KEY" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BOOK-TO-BMONITOR</Value>
+    </Setting>
+    <Setting Name="IDB_SETTINGS_DATASET_VERSION" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">DatasetVersion</Value>
+    </Setting>
+    <Setting Name="MAIL_TEMPLATE_NAME_KO" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">018_MBM_bMonitorExportKO</Value>
+    </Setting>
+    <Setting Name="SEND_REQUEST" Type="System.Boolean" Scope="Application">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="IDB_SETTINGS_BMONITOR_REST_URL" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BMonitorRestUrl</Value>
+    </Setting>
+    <Setting Name="URL_MBM" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">/DigProd/Browse/Project/{idAssetProject}?Key=S_{divisione}</Value>
+    </Setting>
+    <Setting Name="MAIL_RECIPIENTS" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">refosco.s@hyphen-group.com;zanotti.m@hyphen-group.com;amoruso.n@hyphen-group.com;satsili@mondadori.it</Value>
+    </Setting>
+    <Setting Name="IDB_SETTINGS_BMONITOR_HEADER_TOKEN" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BMonitorToken</Value>
+    </Setting>
+    <Setting Name="JSON_ITEMS_PARTITION" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">100</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
